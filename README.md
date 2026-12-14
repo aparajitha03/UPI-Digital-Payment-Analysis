@@ -80,7 +80,7 @@ The project explores transaction patterns, state-wise performance, customer demo
 ![Payment Purpose Analysis](4.Payment%20Purpose%20Analysis.png)
 ### 5. UPI App & Transaction Behaviour Analysis
 
-![UPI App & Transaction Behaviour Analysis](5.UPI%20App%20%26%20Transaction%20Behaviour%20Analysis.png)
+![UPI App & Transaction Behaviour Analysis](5.UPI%20App%20%26%20Transaction%20Behavoiur%20Analysis.png)
 ### 6. UPI Future Trends & Forecast Analysis
 
 ![UPI Future Trends & Forecast Analysis](6.UPI%20Future%20Trend%20and%20Forecast%20Analysis.png)
