@@ -2,7 +2,7 @@
 
 📌 **Project Overview**
 
-This is a Power BI data analytics project focused on analysing UPI and digital payment trends across India using a dataset of 5,000 transactions.
+This is a Power BI data analytics project focused on analysing UPI and digital payment trends across India using a dataset of 12,200 transactions.
 
 The project explores transaction patterns, state-wise performance, customer demographics, and payment purposes through interactive dashboards.
 
@@ -25,7 +25,7 @@ The project explores transaction patterns, state-wise performance, customer demo
 📊 **Dataset**
 
 - Country: India
-- Total Records: 5,000
+- Total Records: 12,200
 - Format: Excel (.xlsx)
 - Data: UPI and digital payment transactions
 
