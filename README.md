@@ -31,7 +31,7 @@ The project explores transaction patterns, state-wise performance, customer demo
 
 📈 **Dashboard Pages**
 
-1. **UPI Transaction Overview **:
+1. **UPI Transaction Overview**:
 - Overall transaction KPIs
 - Monthly transaction trends
 - Payment mode analysis
@@ -43,7 +43,7 @@ The project explores transaction patterns, state-wise performance, customer demo
 - Top 10 states
 - State comparison
 - State-wise success rate
-3. **Customer Demographics Analysis **:
+3. **Customer Demographics Analysis**:
 - Age-group analysis
 - Gender-wise analysis
 - Average transaction amount
@@ -53,7 +53,7 @@ The project explores transaction patterns, state-wise performance, customer demo
 - Purpose-wise transaction value
 - Age group vs. payment purpose
 - Most common payment purposes
-5.** UPI Trends & Forecast Analysis **:
+5.** UPI Trends & Forecast Analysis**:
 - Monthly transaction trends
 - Actual vs. forecast transactions
 - Future transaction value
@@ -80,7 +80,7 @@ The project explores transaction patterns, state-wise performance, customer demo
 ![Payment Purpose Analysis](4.Payment%20Purpose%20Analysis.png)
 ### 5. UPI App & Transaction Behaviour Analysis
 
-![UPI App & Transaction Behaviour Analysis](5.UPI%20App%20%26%20Transaction%20Behavoiur%20Analysis.png)
+![UPI App & Transaction Behaviour Analysis](5.UPI%20App%20%26%20Transaction%20Behaviour%20Analysis.png)
 ### 6. UPI Future Trends & Forecast Analysis
 
 ![UPI Future Trends & Forecast Analysis](6.UPI%20Future%20Trend%20and%20Forecast%20Analysis.png)
